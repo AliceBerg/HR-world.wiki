@@ -1,1 +1,1 @@
-Welcome to the HR-world wiki!
+Welcome to the Future of Work Wiki!
